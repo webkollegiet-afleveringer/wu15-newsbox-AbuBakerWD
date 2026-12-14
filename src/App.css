@@ -1,0 +1,63 @@
+
+.app-container {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  background: #ffffff;
+  position: relative;
+}
+
+.app-content {
+  width: 100%;
+  min-height: 100dvh;
+  padding-bottom: 100px;
+}
+
+.category-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  cursor: pointer;
+}
+
+.card {
+  padding: 16px;
+}
+
+.swipe-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.save-action {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  background: #4a7c1f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+body.dark .app-container {
+  background: #181818;
+  color: #e5e5e5;
+}
+
+@media (min-width: 481px) {
+  .app-container {
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.08);
+  }
+}
+
+@media (max-width: 480px) {
+  .app-container {
+    max-width: 100%;
+    box-shadow: none;
+  }
+}

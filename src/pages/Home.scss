@@ -1,0 +1,37 @@
+.selected-category {
+  margin: 20px 0;
+  padding: 18px;
+  background: #edf3e7;
+  border-radius: 12px;
+
+  h2 {
+    margin: 0 0 12px;
+    color: #4a7c1f;
+    font-size: 22px;
+  }
+}
+
+.all-news-link {
+  display: inline-block;
+  color: #4a7c1f;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+body.dark {
+  .selected-category {
+    background: #293524;
+
+    h2 {
+      color: #9acd60;
+    }
+  }
+
+  .all-news-link {
+    color: #9acd60;
+  }
+}
